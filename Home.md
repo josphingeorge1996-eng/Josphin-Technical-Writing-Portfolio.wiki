@@ -10,8 +10,13 @@ Are you a beginner who thinks data processing came from an alien world, and just
 | Percentage |To get the percentage, divide the value by the total, but put $ signs before the total’s cell letter and number to "lock" it | =(A1/$A11)
 | Average |To get the average of a series of cells, try this formula | =AVERAGE(A1:A10)
 
+
+![images (30)](https://github.com/user-attachments/assets/5fa4e387-3fcd-4e41-92d4-f3c1e34044ba)
+
 ## But, When You Are A Pro
 | Formula Type | Why We Use It?| The Pro Formula |
 --- | --- | ---
 
 Welcome to the Josphin-Technical-Writing-Portfolio wiki!
+Reach out to me at 
+[My LinkedIn Profile!](mailto:https://www.linkedin.com/in/josphin-george-685b45bb/)
