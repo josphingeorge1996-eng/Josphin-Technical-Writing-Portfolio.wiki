@@ -8,7 +8,10 @@ Are you a beginner who thinks data processing came from an alien world, and just
 | Addition| To add values of 2 cells| =SUM(A1:A10)|
 |Subtraction |To subtract one cell's value from another | =(A1-A2)
 | Percentage |To get the percentage, divide the value by the total, but put $ signs before the total’s cell letter and number to "lock" it | =(A1/$A11)
+| Average |To get the average of a series of cells, try this formula | =AVERAGE(A1:A10)
 
 ## But, When You Are A Pro
+| Formula Type | Why We Use It?| The Pro Formula |
+--- | --- | ---
 
 Welcome to the Josphin-Technical-Writing-Portfolio wiki!
