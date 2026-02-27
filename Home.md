@@ -1,7 +1,7 @@
 # Table of Content
 1. [Google Spreadsheet Formulas To Simplify Your Life](#Google-Spreadsheet-Formulas-To-Simplify-Your-Life)
 2. [A Beginner's Guide](#A-Beginners-Guide)
-3. [But, When You Are A Pro](#But-When-You-Are-A-Pro)
+3. [Easier Said Than Done!](#Easier-Said-Than-Done)
 
 # Google Spreadsheet Formulas To Simplify Your Life
 Stuck in a whirlpool of numbers? These easy-peasy formulas will make your 9-5 easier!
