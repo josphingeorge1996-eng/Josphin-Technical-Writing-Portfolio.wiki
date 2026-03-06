@@ -38,7 +38,7 @@ Simple formulas need even simpler instructions. Copy, paste, and become the mast
 <img width="434" height="103" alt="Screenshot 2026-02-27 141245" src="https://github.com/user-attachments/assets/ed7e1122-6b64-4350-b7da-0cd128e9ab62" 
 />
 
-7. Adding more values to the cells below? Don't worry! You can just drag & drop to get their sum
+6. Adding more values to the cells below? Don't worry! You can just drag & drop to get their sum
 <img width="537" height="452" alt="Screenshot 2026-02-27 141437" src="https://github.com/user-attachments/assets/6fd79ae7-e508-4d31-9984-04e0daccdfe8" />
 
 <img width="429" height="360" alt="image" src="https://github.com/user-attachments/assets/33dc2972-bad8-4c6b-b2a5-858cf8dd170f" />
