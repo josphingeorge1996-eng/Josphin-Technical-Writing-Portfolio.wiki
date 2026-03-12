@@ -1,7 +1,7 @@
 # Table of Content
 1. [Google Spreadsheet Formulas To Simplify Your Life](#Google-Spreadsheet-Formulas-To-Simplify-Your-Life)
 2. [A Beginner's Guide](#A-Beginners-Guide)
-3. [Easier Said Than Done!](#Easier-Said-Than-Done)
+3. [Check Out Step-By-Step Process](#Check-Out-Step-By-Step-Process)
 
 # Google Spreadsheet Formulas To Simplify Your Life
 Stuck in a whirlpool of numbers? These easy-peasy formulas will make your 9-5 easier!
@@ -17,7 +17,7 @@ Simple formulas need even simpler instructions. Copy, paste, and become the mast
 | Average |To get the average of a series of cells, try this formula | =AVERAGE(A1:A10)
 
 
-## Easier Said Than Done!
+## Check Out Step-By-Step Process
 
 ### How To Add Numbers In Two Cells
 
